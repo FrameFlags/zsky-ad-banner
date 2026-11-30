@@ -26,13 +26,13 @@ Image host is `raw.githubusercontent.com` — public repo, `content-type: image/
 **Modrinth** (GFM — `[![alt](src)](href)` is supported):
 
 ```markdown
-[![ZSky AI Pro — unlimited video and requests, no credits, no slow mode, no watermark, $19/mo, 50% off first month](https://raw.githubusercontent.com/FrameFlags/zsky-ad-banner/main/banner.png)](https://zsky.ai/?ref=3D7056AD26E9)
+[![ZSky AI Pro — unlimited video and requests, no credits, no slow mode, no watermark, $19/mo, 50% off first month](https://raw.githubusercontent.com/FrameFlags/zsky-ad-banner/refs/heads/main/banner.png)](https://zsky.ai/?ref=3D7056AD26E9)
 ```
 
 **CurseForge** (HTML, saved with `descriptionType: 1`):
 
 ```html
-<p><a href="https://zsky.ai/?ref=3D7056AD26E9" rel="nofollow"><img src="https://raw.githubusercontent.com/FrameFlags/zsky-ad-banner/main/banner.png" alt="ZSky AI Pro — unlimited video and requests, no credits, no slow mode, no watermark, $19/mo, 50% off first month" width="800" /></a></p>
+<p><a href="https://zsky.ai/?ref=3D7056AD26E9" rel="nofollow"><img src="https://raw.githubusercontent.com/FrameFlags/zsky-ad-banner/refs/heads/main/banner.png" alt="ZSky AI Pro — unlimited video and requests, no credits, no slow mode, no watermark, $19/mo, 50% off first month" width="800" /></a></p>
 ```
 
 ## Placement rules (important)
