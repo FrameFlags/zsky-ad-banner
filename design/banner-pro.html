@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>ZSky AI Pro sponsor banner — design source</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1020; }
+  .stage { width: 1200px; height: 150px; overflow: hidden; }
+  svg { display: block; width: 1200px; height: 150px; }
+</style>
+</head>
+<body>
+<div class="stage">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="ZSky AI Pro: unlimited video and requests, no credits, no slow mode, no watermark. $19 per month, save 20 percent yearly. 1080p with audio, 50 percent off first month.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#111A2E"/>
+      <stop offset="1" stop-color="#0D1526"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0891B2"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A3E635"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A3E635" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#A3E635" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <pattern id="pixels" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M14 0H0V14" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <clipPath id="innerClip"><rect x="778" y="34" width="336" height="74"/></clipPath>
+  </defs>
+
+  <!-- base -->
+  <rect width="1200" height="150" fill="url(#bg)"/>
+  <rect width="1200" height="150" fill="url(#grid)"/>
+  <ellipse cx="170" cy="120" rx="340" ry="150" fill="url(#glowL)"/>
+  <ellipse cx="950" cy="70" rx="330" ry="150" fill="url(#glowR)"/>
+  <rect x="0" y="0" width="5" height="150" fill="url(#edge)"/>
+
+  <!-- brand -->
+  <g transform="translate(40,24)">
+    <rect x="0" y="0" width="9" height="9" fill="#A3E635"/>
+    <rect x="11" y="0" width="9" height="9" fill="#22D3EE"/>
+    <rect x="0" y="11" width="9" height="9" fill="#22D3EE"/>
+    <rect x="11" y="11" width="9" height="9" fill="#A3E635"/>
+    <text x="30" y="17" fill="#A3E635" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3.0">ZSKY AI PRO</text>
+  </g>
+
+  <!-- copy: spec-note style -->
+  <text x="40" y="80" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.7">UNLIMITED VIDEO + REQUESTS</text>
+  <text x="40" y="109" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="0.2">NO CREDITS. NO SLOW MODE. NO WATERMARK.</text>
+  <text x="40" y="134" fill="#A3E635" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="0.2">1080p with audio  ·  50% off first month</text>
+
+  <!-- price plaque: dimmed render window -->
+  <g>
+    <rect x="766" y="22" width="368" height="106" rx="3" fill="#0A0F1A" opacity="0.55"/>
+    <rect x="762" y="18" width="368" height="106" rx="3" fill="#1B2230" stroke="#334155" stroke-width="2"/>
+    <rect x="762" y="18" width="368" height="106" rx="3" fill="url(#pixels)"/>
+    <g clip-path="url(#innerClip)">
+      <rect x="778" y="34" width="336" height="74" fill="url(#sky)"/>
+      <circle cx="1064" cy="54" r="12" fill="#A3E635" opacity="0.7"/>
+      <path d="M778 108 L838 68 L884 96 L944 58 L1004 96 L1056 76 L1114 108 Z" fill="#0F766E" opacity="0.8"/>
+      <rect x="778" y="34" width="336" height="74" fill="url(#pixels)" opacity="0.4"/>
+    </g>
+    <rect x="778" y="34" width="336" height="74" fill="#0B1020" opacity="0.62"/>
+
+    <text x="794" y="88" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5">$19</text>
+    <text x="906" y="88" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600">/mo</text>
+    <text x="794" y="111" fill="#A3E635" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2.2">SAVE 20% YEARLY</text>
+
+    <!-- pixel corner accents -->
+    <rect x="762" y="18" width="16" height="16" fill="#A3E635"/>
+    <rect x="1114" y="18" width="16" height="16" fill="#A3E635"/>
+    <rect x="762" y="108" width="16" height="16" fill="#22D3EE"/>
+    <rect x="1114" y="108" width="16" height="16" fill="#22D3EE"/>
+  </g>
+</svg>
+</div>
+</body>
+</html>
