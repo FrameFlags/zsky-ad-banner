@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>ZSky AI sponsor banner — design source</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1020; }
+  .stage { width: 1200px; height: 150px; overflow: hidden; }
+  svg { display: block; width: 1200px; height: 150px; }
+</style>
+</head>
+<body>
+<div class="stage">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="ZSky AI — free AI images and video. No card. No ads. No generation limits.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#111A2E"/>
+      <stop offset="1" stop-color="#0D1526"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0891B2"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A3E635"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A3E635" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#A3E635" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <pattern id="pixels" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M14 0H0V14" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <clipPath id="innerClip"><rect x="782" y="34" width="336" height="82"/></clipPath>
+  </defs>
+
+  <!-- base -->
+  <rect width="1200" height="150" fill="url(#bg)"/>
+  <rect width="1200" height="150" fill="url(#grid)"/>
+  <ellipse cx="150" cy="120" rx="330" ry="150" fill="url(#glowL)"/>
+  <ellipse cx="950" cy="70" rx="330" ry="150" fill="url(#glowR)"/>
+  <rect x="0" y="0" width="5" height="150" fill="url(#edge)"/>
+  <line x1="700" y1="28" x2="700" y2="122" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- brand -->
+  <g transform="translate(62,30)">
+    <rect x="0" y="0" width="9" height="9" fill="#A3E635"/>
+    <rect x="11" y="0" width="9" height="9" fill="#22D3EE"/>
+    <rect x="0" y="11" width="9" height="9" fill="#22D3EE"/>
+    <rect x="11" y="11" width="9" height="9" fill="#A3E635"/>
+    <text x="30" y="17" fill="#A3E635" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3.2">ZSKY AI</text>
+  </g>
+
+  <!-- copy -->
+  <text x="62" y="84" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" letter-spacing="-0.7">Free AI images &amp; video.</text>
+  <text x="62" y="119" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="0.3">No card. No ads. No generation limits.</text>
+
+  <!-- voxel portal / render window -->
+  <g>
+    <rect x="766" y="22" width="368" height="106" rx="3" fill="#0A0F1A" opacity="0.55"/>
+    <rect x="762" y="18" width="368" height="106" rx="3" fill="#1B2230" stroke="#334155" stroke-width="2"/>
+    <rect x="762" y="18" width="368" height="106" rx="3" fill="url(#pixels)"/>
+
+    <g clip-path="url(#innerClip)">
+      <rect x="782" y="34" width="336" height="82" fill="url(#sky)"/>
+      <circle cx="1064" cy="58" r="13" fill="#A3E635" opacity="0.92"/>
+      <path d="M782 116 L842 74 L886 100 L946 60 L1006 102 L1056 80 L1118 116 Z" fill="#0F766E" opacity="0.9"/>
+      <path d="M782 116 L842 90 L900 116 Z" fill="#115E59" opacity="0.85"/>
+      <rect x="782" y="34" width="336" height="82" fill="url(#pixels)" opacity="0.45"/>
+      <!-- waveform: synced audio hint -->
+      <polyline points="792,108 800,108 804,98 808,116 812,103 816,108 826,108 830,101 834,113 838,108 848,108 852,105 856,110 860,108 870,108" fill="none" stroke="#A3E635" stroke-width="2" stroke-linejoin="round" opacity="0.95"/>
+    </g>
+
+    <!-- pixel corner accents -->
+    <rect x="762" y="18" width="16" height="16" fill="#A3E635"/>
+    <rect x="1114" y="18" width="16" height="16" fill="#A3E635"/>
+    <rect x="762" y="108" width="16" height="16" fill="#22D3EE"/>
+    <rect x="1114" y="108" width="16" height="16" fill="#22D3EE"/>
+    <!-- filmstrip sprockets -->
+    <g fill="#0A0F1A" opacity="0.7">
+      <rect x="790" y="116" width="10" height="4" rx="1"/><rect x="812" y="116" width="10" height="4" rx="1"/>
+      <rect x="834" y="116" width="10" height="4" rx="1"/><rect x="856" y="116" width="10" height="4" rx="1"/>
+      <rect x="878" y="116" width="10" height="4" rx="1"/><rect x="900" y="116" width="10" height="4" rx="1"/>
+    </g>
+  </g>
+</svg>
+</div>
+</body>
+</html>
